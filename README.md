@@ -1,0 +1,1 @@
+The current repo serves as a practice for the odinproject and also serves as a practice to making html
