@@ -1,3 +1,19 @@
-* {
-    color:purple;
+h1 {
+    color:greenyellow;
+}
+
+.alert-text{
+    color: red;
+}
+
+.alert-text{
+    background-color: aliceblue;
+}
+
+.subsection.header {
+  color: red;
+}
+
+.subsection#preview {
+  color: blue;
 }
